@@ -1,0 +1,270 @@
+{
+ "block": 68716852,
+ "markets": [
+  {
+   "symbol": "METAc",
+   "token": "0xb2000000000000000000008bC8786B856E61707C",
+   "feed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
+   "pool": "0xd072410fa13D242e1d53721Bcf7AF02e3455DC96",
+   "poolUsdc": 447571,
+   "nav": 646.61333863,
+   "navUpdatedAt": 1796928682
+  },
+  {
+   "symbol": "AMZNc",
+   "token": "0xb200000000000000000000d9192b6B456483C2E8",
+   "feed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
+   "pool": "0x532e0F46d1e528507FC9454d5847C231f23bDDf6",
+   "poolUsdc": 433099,
+   "nav": 249.512525,
+   "navUpdatedAt": 1796932530
+  },
+  {
+   "symbol": "GOOGLc",
+   "token": "0xb2000000000000000000002D0BA3164cc74f58B7",
+   "feed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+   "pool": "0x16c70F04C3080a127486Cdf5a4C33c066bBF47C3",
+   "poolUsdc": 302865,
+   "nav": 270.89046934,
+   "navUpdatedAt": 1796932855
+  },
+  {
+   "symbol": "NVDAc",
+   "token": "0xb20000000000000000000078ee7ce2fE4908108C",
+   "feed": "0x04689a41629776563E6822F76f2e57D148d28513",
+   "pool": "0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC",
+   "poolUsdc": 155414,
+   "nav": 126.33332315,
+   "navUpdatedAt": 1796929369
+  },
+  {
+   "symbol": "TSLAc",
+   "token": "0xb2000000000000000000001e800a7f5189430cD0",
+   "feed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+   "pool": "0x7A33000372f3F028f074182CCb9d16cBEEfBF920",
+   "poolUsdc": 123185,
+   "nav": 347.393225,
+   "navUpdatedAt": 1796927486
+  },
+  {
+   "symbol": "AAPLc",
+   "token": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+   "feed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+   "pool": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
+   "poolUsdc": 78178,
+   "nav": 343.32295921,
+   "navUpdatedAt": 1796925773
+  },
+  {
+   "symbol": "MSFTc",
+   "token": "0xB200000000000000000000Ab99cFa739E253872B",
+   "feed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
+   "pool": "0x2740C0faAb738F6e346e545fDE02aEF9B1A01ee7",
+   "poolUsdc": 15439,
+   "nav": 444.12523403,
+   "navUpdatedAt": 1796928006
+  }
+ ],
+ "skipped": [
+  {
+   "symbol": "ABTc",
+   "token": "0xb200000000000000000000D6351D2Eb7ED29bf0b",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "APPc",
+   "token": "0xb20000000000000000000006f910a0e7BBD3c168",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "ONc",
+   "token": "0xB20000000000000000000085367ee92c15B5F613",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "PRAXc",
+   "token": "0xb20000000000000000000060b0B6e14c9BBd1939",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "TNDMc",
+   "token": "0xB2000000000000000000001F6B9c31e43560a924",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "YETIc",
+   "token": "0xb200000000000000000000613C15F118DF2b189B",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "CSCOc",
+   "token": "0xb20000000000000000000015776Ea82655C4F034",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "CMCSAc",
+   "token": "0xb2000000000000000000003bd46dbdE905508B16",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "LLYc",
+   "token": "0xB200000000000000000000f1a0F91e34892E4718",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "LITEc",
+   "token": "0xB200000000000000000000eDA6C2c6F11E0F838f",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "MRNAc",
+   "token": "0xB200000000000000000000e215e9B76ecBA02468",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "NOWc",
+   "token": "0xB20000000000000000000082Cd2C7801305808Df",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "KOc",
+   "token": "0xb200000000000000000000ffef181DB6dC5ed6A3",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "PGc",
+   "token": "0xb200000000000000000000c25611C4BdA138d298",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "AMATc",
+   "token": "0xb2000000000000000000009C1A6794874DdAb197",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "ABNBc",
+   "token": "0xb200000000000000000000045beafafBE0Dc7664",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "AVGOc",
+   "token": "0xB200000000000000000000Fc737aeA6196aB5a4c",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "CVXc",
+   "token": "0xB2000000000000000000003bf350E420c13e431a",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "HDc",
+   "token": "0xB200000000000000000000b11c7e7295fE11fBa7",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "ISRGc",
+   "token": "0xB2000000000000000000002F7Bd112b645574214",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "KLACc",
+   "token": "0xB200000000000000000000DBa9e310296C1066C0",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "MRVLc",
+   "token": "0xB200000000000000000000eC3c4c7395Cc609813",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "MCDc",
+   "token": "0xb200000000000000000000d2f4cf2f7DEBB244BB",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "MUc",
+   "token": "0xb200000000000000000000Fd2f87532B90095211",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "NKEc",
+   "token": "0xB20000000000000000000071F6c75C5892b09Beb",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "ORCLc",
+   "token": "0xb200000000000000000000347AFbA223D7B6b63C",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "PLTRc",
+   "token": "0xb2000000000000000000007d16372840dF4dAbbe",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "PEPc",
+   "token": "0xB2000000000000000000006d1bC7Faa266Eb099D",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "PFEc",
+   "token": "0xB20000000000000000000018FE7eC7d6DfeeB528",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "SNOWc",
+   "token": "0xB2000000000000000000004AcDC9A922FCfBCc7f",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "SOc",
+   "token": "0xB200000000000000000000F814b4666c2d70a670",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "TGTc",
+   "token": "0xb200000000000000000000c715439d0CC5A8c67d",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "UPSc",
+   "token": "0xb2000000000000000000008D84C0d360848dBbdE",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "DDOGc",
+   "token": "0xb2000000000000000000002C99976e240eD773E6",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "GHc",
+   "token": "0xb200000000000000000000a38C42528965929536",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "ADIc",
+   "token": "0xB200000000000000000000c33e458d1f892A7917",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "CACIc",
+   "token": "0xB200000000000000000000945159687D4C2d43D0",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "CATc",
+   "token": "0xB2000000000000000000005de7f2E0AcA219c070",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "IBRXc",
+   "token": "0xB20000000000000000000077D13D6c79B6C11c5A",
+   "reason": "no NAV feed"
+  },
+  {
+   "symbol": "LRCXc",
+   "token": "0xB20000000000000000000034975347FF1848AAb9",
+   "reason": "no NAV feed"
+  }
+ ]
+}

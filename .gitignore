@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules
+.next
+.progress/
+out/
+cache/
+broadcast/
+next-env.d.ts
