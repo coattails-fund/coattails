@@ -84,4 +84,4 @@ Any fee source pays USDC in: call `fund(amount, source)` to label the payment, o
 
 Every write transaction carries the ERC-8021 Builder Code in `NEXT_PUBLIC_BUILDER_CODE`.
 
-Coinbase tokenized stocks give economic exposure to the underlying shares and carry no voting rights. They are not offered to US persons, and the app blocks visitors from the United States.
+Coinbase tokenized stocks give economic exposure to the underlying shares and carry no voting rights. They are not offered to US persons, and the pay-in page is closed to visitors from the United States.

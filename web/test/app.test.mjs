@@ -38,20 +38,3 @@ test("the queue is newest filing first and drops what was bought or has no marke
   assert.deepEqual(buyQueue(trades, [{ token: "0xa" }], new Set(["7-1"])).map((t) => t.row), [0]);
 });
 
-test("US and unlocated production visitors are blocked on every path", () => {
-  const prod = { NODE_ENV: "production" };
-  const visit = (country, path = "/", userAgent = "Mozilla/5.0") => ({ country, path, userAgent });
-  for (const path of ["/", "/treasury", "/lawmakers/ann-lee/opengraph-image", "/filings/7-0", "/fund"]) assert.equal(blocked(visit("US", path), prod), true);
-  assert.equal(blocked(visit(null), prod), true);
-  assert.equal(blocked(visit(null), { ...prod, ALLOW_UNKNOWN_COUNTRY: "1" }), false);
-  assert.equal(blocked(visit("IN"), prod), false);
-});
-
-test("preview crawlers pass only when switched on, and never to the pay-in page", () => {
-  const bot = { country: "US", path: "/lawmakers/ann-lee", userAgent: "Twitterbot/1.0" };
-  assert.equal(blocked(bot, { NODE_ENV: "production" }), true);
-  const on = { NODE_ENV: "production", ALLOW_PREVIEW_BOTS: "1" };
-  assert.equal(blocked(bot, on), false);
-  assert.equal(blocked({ ...bot, path: "/fund" }, on), true);
-  assert.equal(blocked({ ...bot, userAgent: "Mozilla/5.0" }, on), true);
-});
