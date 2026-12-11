@@ -297,7 +297,7 @@ main.empty { max-width: 560px; margin: 12vh auto; }
   .site-bar { padding-block: 14px; }
   .site-bar nav a:not(.btn) { display: none; }
   .hero { min-height: 0; padding-bottom: 40px; }
-  .hero h1 { font-size: 10vw; margin-bottom: 4px; }
+  .hero h1 { font-size: 8.5vw; margin-bottom: 4px; }
   .hero-paper { grid-template-columns: minmax(0, 1fr); }
   .hero .btn { width: 100%; }
   .ticket { margin: -6px 8px 0 24px; }
