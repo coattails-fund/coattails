@@ -1,0 +1,194 @@
+{
+ "d6d3398297b0b06f": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/Drakirke/status/2084505579846873292",
+  "file": "DEMAND.md",
+  "line": 5,
+  "at": "2026-12-10"
+ },
+ "c9e666ea2825afd6": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/HorseTrader3/status/2112194028456333550",
+  "file": "DEMAND.md",
+  "line": 12,
+  "at": "2026-12-10"
+ },
+ "4988bd48151fd22b": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/Pupupeepeeprsn/status/2128913887802347899",
+  "file": "DEMAND.md",
+  "line": 19,
+  "at": "2026-12-10"
+ },
+ "0f16d1daf52cb616": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/flxrnc/status/2074472649804136778",
+  "file": "DEMAND.md",
+  "line": 26,
+  "at": "2026-12-10"
+ },
+ "d2065efa84a0d48c": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/secinsiderfeed/status/2078174851156541730",
+  "file": "DEMAND.md",
+  "line": 33,
+  "at": "2026-12-10"
+ },
+ "8dc819e8cba12cab": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/AutopilotApp/comments/1ua3olc/anyone_outside_the_us_managed_to_connect/",
+  "file": "DEMAND.md",
+  "line": 40,
+  "at": "2026-12-10"
+ },
+ "a2e814f9dccaddf9": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/AutopilotApp/comments/1tyd4hf/investing_in_autopilot_outside_the_us_seeking/",
+  "file": "DEMAND.md",
+  "line": 47,
+  "at": "2026-12-10"
+ },
+ "f9122dbbee07982b": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/AutopilotApp/comments/1u6y69v/using_autopilot_free_versionnonus/",
+  "file": "DEMAND.md",
+  "line": 54,
+  "at": "2026-12-10"
+ },
+ "2a5fa6caa0136fab": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/AutopilotApp/comments/1xpjrvy/copying_congress_supposedly_means_missing_the/",
+  "file": "DEMAND.md",
+  "line": 61,
+  "at": "2026-12-10"
+ },
+ "cf9d31b3e3606223": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://truewalletapp.com/blog/pelosi-tracker-europe/",
+  "file": "DEMAND.md",
+  "line": 68,
+  "at": "2026-12-10"
+ },
+ "9c8a4965645ee293": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://datadriveninvestor.com/articles/i-tried-copying-congresss-stock-trades-with-the-real-disclosure-lag-after-442-purchases-spy-still-won",
+  "file": "DEMAND.md",
+  "line": 75,
+  "at": "2026-12-10"
+ },
+ "889a0f32bafba369": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://arxiv.org/abs/2602.05514",
+  "file": "DEMAND.md",
+  "line": 82,
+  "at": "2026-12-10"
+ },
+ "7a13af0e249f7f81": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://github.com/foundry-rs/foundry/releases/tag/v1.9.0",
+  "file": "EDGE.md",
+  "line": 7,
+  "at": "2026-12-10"
+ },
+ "2669c750d9cbe15e": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://docs.base.org/base-chain/specs/reference/b20/changelog",
+  "file": "EDGE.md",
+  "line": 14,
+  "at": "2026-12-10"
+ },
+ "1cbd60262a2f8013": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.base.org/blog/b20-tokenized-stocks-on-base",
+  "file": "EDGE.md",
+  "line": 21,
+  "at": "2026-12-10"
+ },
+ "b2117e4fc0b4e63c": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.prnewswire.com/news-releases/coinbase-selects-chainlink-to-bring-new-tokenized-stocks-to-millions-of-defi-users-302858414.html",
+  "file": "EDGE.md",
+  "line": 28,
+  "at": "2026-12-10"
+ },
+ "1574db8008a095c1": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://crypto.news/coinbase-tokenized-stocks-hit-10b-in-trading-volume-on-aero/",
+  "file": "USERS.md",
+  "line": 28,
+  "at": "2026-12-10"
+ },
+ "975ae35c0f059a06": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://en.wikipedia.org/wiki/STOCK_Act",
+  "file": "EDGE.md",
+  "line": 42,
+  "at": "2026-12-10"
+ },
+ "f6007a21690cb762": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://x.com/flxrnc/status/2074472649804136778",
+  "file": "EDGE.md",
+  "line": 49,
+  "at": "2026-12-10"
+ },
+ "3803db97be0ae03c": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://github.com/daviddme/capitol-alpha-terminal",
+  "file": "EDGE.md",
+  "line": 56,
+  "at": "2026-12-10"
+ },
+ "f0f63c55e79dd16a": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://arxiv.org/abs/2602.05514",
+  "file": "EDGE.md",
+  "line": 63,
+  "at": "2026-12-10"
+ },
+ "7cf3776001cd7115": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://arxiv.org/abs/2610.21491",
+  "file": "EDGE.md",
+  "line": 70,
+  "at": "2026-12-10"
+ },
+ "7941d3bd5c42ce51": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://truewalletapp.com/blog/autopilot-app-availability/",
+  "file": "USERS.md",
+  "line": 18,
+  "at": "2026-12-10"
+ },
+ "158dca9d2f5a8a63": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.reddit.com/r/TrumpsTrades/comments/1y7uy3t/an_absolute_beginners_guide_to_copytrading/",
+  "file": "USERS.md",
+  "line": 23,
+  "at": "2026-12-10"
+ }
+}
