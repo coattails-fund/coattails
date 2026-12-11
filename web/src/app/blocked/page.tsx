@@ -1,10 +1,10 @@
-export const metadata = { title: "Coattails is not available in your region" };
+export const metadata = { title: "Coattails serves visitors outside the United States" };
 
 export default function Blocked() {
   return (
     <main className="blocked">
-      <h1>Not available in your region</h1>
-      <p>Coinbase tokenized stocks are not offered to US persons, so Coattails is closed to visitors from the United States.</p>
+      <h1>Coattails serves visitors outside the United States</h1>
+      <p>Coinbase tokenized stocks are offered outside the US only, and this site follows the same rule.</p>
     </main>
   );
 }

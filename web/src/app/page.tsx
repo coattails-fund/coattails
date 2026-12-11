@@ -56,9 +56,9 @@ export default async function Page() {
 
       <section className="hero">
         <div>
-          <h1>Congress files. The treasury buys.</h1>
+          <h1>The House files. The treasury buys.</h1>
           <p>
-            Members of Congress must publish their stock trades. A community treasury on Base buys the same names as Coinbase
+            Members of the U.S. House must publish their stock trades. A community treasury on Base buys the same names as Coinbase
             tokenized stocks and ties every purchase to the filing line that triggered it.
           </p>
           <ul className="figures">

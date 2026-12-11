@@ -7,7 +7,7 @@ const body = Public_Sans({ subsets: ["latin"], variable: "--body" });
 const typed = Courier_Prime({ weight: ["400", "700"], subsets: ["latin"], variable: "--typed" });
 
 export const metadata: Metadata = {
-  title: "Coattails: a community treasury that buys what Congress discloses",
+  title: "Coattails: a community treasury that buys what the House discloses",
   description: "Every purchase on Base is tied to the STOCK Act filing line that triggered it.",
 };
 
