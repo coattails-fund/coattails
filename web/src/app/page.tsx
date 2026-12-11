@@ -190,7 +190,7 @@ export default async function Page() {
           add to it. The contract spends USDC on a signed filing line only, once per line, inside a per-purchase cap and a daily cap, at
           a price held to Chainlink NAV. Owner withdrawals are announced onchain seven days ahead.
         </p>
-        {treasury && !onFork && <Fund treasury={treasury} />}
+        {!onFork && <Fund treasury={treasury} />}
       </section>
 
       <footer>

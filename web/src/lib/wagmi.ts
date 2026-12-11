@@ -1,6 +1,6 @@
 import { createConfig, fallback, http } from "wagmi";
 import { base } from "wagmi/chains";
-import { coinbaseWallet, injected } from "wagmi/connectors";
+import { coinbaseWallet, injected, walletConnect } from "wagmi/connectors";
 import { Attribution } from "ox/erc8021";
 
 // ERC-8021 data suffix, appended to every transaction this app sends (docs.base.org Builder Codes).
@@ -9,7 +9,11 @@ export const DATA_SUFFIX = code ? Attribution.toDataSuffix({ codes: [code] }) : 
 
 export const config = createConfig({
   chains: [base],
-  connectors: [coinbaseWallet({ appName: "Coattails" }), injected()],
+  connectors: [
+    coinbaseWallet({ appName: "Coattails" }),
+    ...(process.env.NEXT_PUBLIC_WC_PROJECT_ID ? [walletConnect({ projectId: process.env.NEXT_PUBLIC_WC_PROJECT_ID, telemetryEnabled: false })] : []),
+    injected(),
+  ],
   transports: {
     [base.id]: process.env.NEXT_PUBLIC_RPC_URL
       ? http(process.env.NEXT_PUBLIC_RPC_URL)
