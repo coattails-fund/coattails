@@ -1,5 +1,7 @@
 # Coattails
 
+**Live app:** https://coattails-phi.vercel.app
+
 A community treasury on Base that buys what members of the U.S. House disclose buying, and shows every purchase next to the filing that triggered it.
 
 House members publish each stock trade in a Periodic Transaction Report under the STOCK Act. Coattails reads those reports from the Clerk of the House, finds the purchases that match a Coinbase tokenized stock with live onchain liquidity, and buys them with the community's USDC. Fees come in, an approved purchase goes out, and a report reconciles the two to the cent.
