@@ -1,8 +1,6 @@
 # Coattails
 
-**Live app:** https://coattails.darkbook.io
-
-**Contact:** hello@darkbook.io
+**Live app:** https://coattails-phi.vercel.app
 
 A community treasury on Base that buys what members of the U.S. House disclose buying, and shows every purchase next to the filing that triggered it.
 
