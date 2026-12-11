@@ -8,6 +8,20 @@ House members publish each stock trade in a Periodic Transaction Report under th
 
 Built for Base "Stocks Maxxing": community fees into a visible stock treasury.
 
+## The app
+
+| Page | What it shows |
+|---|---|
+| [/](https://coattails-phi.vercel.app) | The latest filing slip beside its treasury buy, the reconcile line, the scoreboard, and how many lawmakers are down since their filings went public |
+| [/treasury](https://coattails-phi.vercel.app/treasury) | Holdings at NAV, the reconcile equation, every purchase beside its filing line, and the buy list priced live from Chainlink and Aerodrome |
+| [/lawmakers](https://coattails-phi.vercel.app/lawmakers) | Every member with a disclosed purchase, ranked by return since disclosure, hit rate, picks or days to disclose |
+| [/lawmakers/gilbert-cisneros](https://coattails-phi.vercel.app/lawmakers/gilbert-cisneros) | One member's picks: entry, latest close, return, sparkline, filing PDF and whether the treasury mirrored it |
+| [/filings](https://coattails-phi.vercel.app/filings) | Every disclosed purchase line, filtered by status, stock or lawmaker |
+| [/filings/20037940-12](https://coattails-phi.vercel.app/filings/20037940-12) | The typed filing slip, the PDF and its hash, and the buy or the queue position |
+| [/fund](https://coattails-phi.vercel.app/fund) | Pay USDC in from a wallet, the call a community coin makes, and every source that has paid in |
+
+Every lawmaker page and filing page carries its own link card, so a shared link shows the name, the return since disclosure and the picks. Filters and sort order live in the URL.
+
 ## What it does
 
 - **Reads the filings.** The ingest pulls the Clerk's yearly index and every trade report in the window, parses ticker, side, dates and amount range, and records the SHA-256 of each PDF.
@@ -27,7 +41,7 @@ usdc      funded 100 + direct 0 = spent 78 + withdrawn 0 + held 22
 RECONCILED
 ```
 
-The 12 fork tests cover the purchase path across all seven tokens, replay, forged and edited approvals, caller checks, expiry, both caps, the NAV price guard, the swap callback and the delayed withdrawal.
+The 12 Solidity fork tests cover the purchase path across all seven tokens, replay, forged and edited approvals, caller checks, expiry, both caps, the NAV price guard, the swap callback and the delayed withdrawal. `npm test` covers the filing parser, filing status, lawmaker figures, the buy order, wallet listing and the US block.
 
 ## Run it
 
@@ -64,7 +78,9 @@ Any fee source pays USDC in: call `fund(amount, source)` to label the payment, o
 | `contracts/src/Coattails.sol` | Treasury: signed filing approvals, caps, NAV-guarded swap, reconcile records |
 | `web/keeper/` | Filing ingest and parser, market discovery, deploy, fund, execute, report |
 | `web/lib/reconcile.mjs` | One reconcile used by both the command line and the page |
-| `web/src/` | Next.js app with holdings, filing slips, leaderboard |
+| `web/src/app/(site)/` | Landing page |
+| `web/src/app/(app)/` | Treasury, lawmakers, filings and funding pages with their link cards |
+| `web/src/lib/` | Filing status and lawmaker figures, live chain reads, the US block |
 
 Every write transaction carries the ERC-8021 Builder Code in `NEXT_PUBLIC_BUILDER_CODE`.
 

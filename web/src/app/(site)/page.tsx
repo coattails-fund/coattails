@@ -161,7 +161,7 @@ sha256 ${line.pdfSha256.slice(0, 26)}…`}</code></pre>
         </section>
 
         <section className="block rules-band">
-          <h2>The contract says no for you</h2>
+          <h2>What the contract refuses</h2>
           <dl>
             <div><dt>Same line twice</dt><dd>Each filing line can be bought once. A second try reverts.</dd></div>
             <div><dt>A stock nobody filed</dt><dd>Without a signature over that exact line, token and amount, there is no swap.</dd></div>

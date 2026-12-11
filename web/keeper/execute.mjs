@@ -8,7 +8,7 @@ import { buyQueue } from "../lib/queue.mjs";
 const treasury = need("TREASURY");
 const attestor = privateKeyToAccount(need("ATTESTOR_KEY"));
 const w = wallet("KEEPER_KEY");
-const usdcIn = BigInt(Math.round(Number(process.env.BUY_USDC || 5) * 1e6));
+const usdcIn = BigInt(Math.round(Number(process.env.BUY_USDC || 3) * 1e6));
 const limit = Number(process.env.MAX_BUYS || 50);
 const read = (address, abi, functionName, args) => client.readContract({ address, abi, functionName, args });
 

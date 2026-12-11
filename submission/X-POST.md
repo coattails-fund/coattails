@@ -12,16 +12,24 @@ https://coattails-phi.vercel.app
 @buildonbase
 
 **2/**
+18 of 20 lawmakers are down on their disclosed picks since the public could see them.
+
+Pick your fighter: https://coattails-phi.vercel.app/lawmakers
+
+**3/**
+Every lawmaker has a scoreboard page. Every filing line has a typed slip with its PDF.
+https://coattails-phi.vercel.app/lawmakers/cleo-fields
+
+**4/**
 It reads trade reports straight from the Clerk of the House.
 Since Oct 11: 91 reports, 219 disclosed stock buys, 95 in names Coinbase has tokenized, 26 with a live Aerodrome pool and Chainlink NAV.
 
-**3/**
+**5/**
 The contract decides what it may buy: one signed filing line, one time, capped per purchase and per day, priced against Chainlink NAV. Withdrawals wait seven days in public.
 
-**4/**
-The reconcile report is the product: USDC received = USDC spent + held, and every token traces to a PDF with its hash onchain.
+USDC received = USDC spent + withdrawn + held, checked on every page load.
 
-**5/**
-Plus a leaderboard: whose disclosed picks are actually up since the public could see them.
+**6/**
+Running a community coin on Base? Route a share of the fees: https://coattails-phi.vercel.app/fund
 
 Not available to US persons. Tokenized stocks carry no voting rights.
