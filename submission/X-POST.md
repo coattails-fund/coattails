@@ -8,7 +8,7 @@ House members have to publish their stock trades. So I built a community treasur
 Coattails: fees in, tokenized stock out, every purchase pinned to the filing line that triggered it. On @base.
 
 [LOOM]
-https://coattails-phi.vercel.app
+https://coattails.darkbook.io
 @buildonbase
 
 **2/**
