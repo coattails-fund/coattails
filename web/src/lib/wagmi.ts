@@ -11,7 +11,9 @@ export const config = createConfig({
   chains: [base],
   connectors: [coinbaseWallet({ appName: "Coattails" }), injected()],
   transports: {
-    [base.id]: fallback([http("https://mainnet.base.org"), http("https://base-rpc.publicnode.com"), http("https://base.drpc.org")]),
+    [base.id]: process.env.NEXT_PUBLIC_RPC_URL
+      ? http(process.env.NEXT_PUBLIC_RPC_URL)
+      : fallback([http("https://mainnet.base.org"), http("https://base-rpc.publicnode.com"), http("https://base.drpc.org")]),
   },
   ssr: true,
 });
