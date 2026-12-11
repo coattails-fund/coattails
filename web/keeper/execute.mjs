@@ -3,18 +3,16 @@
 import { privateKeyToAccount } from "viem/accounts";
 import { USDC, erc20Abi, filingTypes, treasuryAbi } from "../lib/abi.mjs";
 import { client, data, dataSuffix, mined, need, wallet } from "./env.mjs";
+import { buyQueue } from "../lib/queue.mjs";
 
 const treasury = need("TREASURY");
 const attestor = privateKeyToAccount(need("ATTESTOR_KEY"));
 const w = wallet("KEEPER_KEY");
 const usdcIn = BigInt(Math.round(Number(process.env.BUY_USDC || 5) * 1e6));
 const limit = Number(process.env.MAX_BUYS || 50);
-const markets = new Set(data("markets.json").markets.map((m) => m.token));
 const read = (address, abi, functionName, args) => client.readContract({ address, abi, functionName, args });
 
-const queue = data("trades.json")
-  .trades.filter((t) => t.type === "P" && markets.has(t.token))
-  .sort((a, b) => b.filed.localeCompare(a.filed) || b.traded.localeCompare(a.traded));
+const queue = buyQueue(data("trades.json").trades, data("markets.json").markets);
 
 let bought = 0;
 for (const t of queue) {

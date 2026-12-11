@@ -8,7 +8,6 @@ import { leaderboard } from "./leaderboard.mjs";
 
 const CLERK = "https://disclosures-clerk.house.gov/public_disc";
 const TOKENS = "https://api.coinbase.com/v1/tokenized-stocks";
-const days = Number(process.env.WINDOW_DAYS ?? 60);
 const root = new URL("..", import.meta.url).pathname;
 const cache = root + "cache/ptr";
 mkdirSync(cache, { recursive: true });
@@ -37,14 +36,15 @@ async function index(year) {
     const [mo, d, y] = f("FilingDate").split("/");
     return {
       docId: f("DocID"), year, type: f("FilingType"),
-      member: `${f("First")} ${f("Last")}`.trim(), district: f("StateDst"),
+      member: `${f("First")} ${f("Last")}`.replace(/\s(Mr|Mrs|Ms|Dr|Hon)\.?(?=\s)/g, "").trim(), district: f("StateDst"),
       filed: `${y}-${mo?.padStart(2, "0")}-${d?.padStart(2, "0")}`,
     };
   });
 }
 
 const now = new Date();
-const since = new Date(now - days * 864e5).toISOString().slice(0, 10);
+// The window starts at a fixed day and only grows, so a filing line the treasury bought stays in the data.
+const since = process.env.WINDOW_DAYS ? new Date(now - Number(process.env.WINDOW_DAYS) * 864e5).toISOString().slice(0, 10) : "2026-10-11";
 const years = [...new Set([Number(since.slice(0, 4)), now.getUTCFullYear()])];
 const [list, ...indexes] = await Promise.all([tokens(), ...years.map(index)]);
 const bySymbol = new Map(list.map((t) => [t.symbol, t]));
@@ -80,5 +80,5 @@ const summary = {
 };
 mkdirSync(root + "data", { recursive: true });
 writeFileSync(root + "data/trades.json", JSON.stringify({ summary, trades: filings }));
-writeFileSync(root + "data/leaderboard.json", JSON.stringify(await leaderboard(mirrorable)));
+writeFileSync(root + "data/leaderboard.json", JSON.stringify(await leaderboard(buys, since)));
 console.log(JSON.stringify(summary, null, 1));

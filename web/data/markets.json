@@ -1,68 +1,68 @@
 {
- "block": 68718768,
+ "block": 69036787,
  "markets": [
   {
    "symbol": "METAc",
    "token": "0xb2000000000000000000008bC8786B856E61707C",
    "feed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
    "pool": "0xd072410fa13D242e1d53721Bcf7AF02e3455DC96",
-   "poolUsdc": 451853,
-   "nav": 646.61333863,
-   "navUpdatedAt": 1796928682
+   "poolUsdc": 606299,
+   "nav": 658.74664477,
+   "navUpdatedAt": 1796996640
   },
   {
    "symbol": "AMZNc",
    "token": "0xb200000000000000000000d9192b6B456483C2E8",
    "feed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
    "pool": "0x532e0F46d1e528507FC9454d5847C231f23bDDf6",
-   "poolUsdc": 413307,
-   "nav": 249.512525,
-   "navUpdatedAt": 1796932530
-  },
-  {
-   "symbol": "GOOGLc",
-   "token": "0xb2000000000000000000002D0BA3164cc74f58B7",
-   "feed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
-   "pool": "0x16c70F04C3080a127486Cdf5a4C33c066bBF47C3",
-   "poolUsdc": 293966,
-   "nav": 270.89046934,
-   "navUpdatedAt": 1796932855
+   "poolUsdc": 468386,
+   "nav": 250.66,
+   "navUpdatedAt": 1796993014
   },
   {
    "symbol": "NVDAc",
    "token": "0xb20000000000000000000078ee7ce2fE4908108C",
    "feed": "0x04689a41629776563E6822F76f2e57D148d28513",
    "pool": "0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC",
-   "poolUsdc": 217352,
-   "nav": 126.33332315,
-   "navUpdatedAt": 1796929369
+   "poolUsdc": 267327,
+   "nav": 126.19284762,
+   "navUpdatedAt": 1796991292
+  },
+  {
+   "symbol": "GOOGLc",
+   "token": "0xb2000000000000000000002D0BA3164cc74f58B7",
+   "feed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
+   "pool": "0x16c70F04C3080a127486Cdf5a4C33c066bBF47C3",
+   "poolUsdc": 212924,
+   "nav": 266.93562846,
+   "navUpdatedAt": 1796991003
   },
   {
    "symbol": "TSLAc",
    "token": "0xb2000000000000000000001e800a7f5189430cD0",
    "feed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
    "pool": "0x7A33000372f3F028f074182CCb9d16cBEEfBF920",
-   "poolUsdc": 123366,
-   "nav": 347.393225,
-   "navUpdatedAt": 1796927486
-  },
-  {
-   "symbol": "AAPLc",
-   "token": "0xb200000000000000000000C2e324d24d7eEcd1fb",
-   "feed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
-   "pool": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
-   "poolUsdc": 69042,
-   "nav": 343.32295921,
-   "navUpdatedAt": 1796925773
+   "poolUsdc": 123998,
+   "nav": 345.86,
+   "navUpdatedAt": 1796997637
   },
   {
    "symbol": "MSFTc",
    "token": "0xB200000000000000000000Ab99cFa739E253872B",
    "feed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
    "pool": "0x2740C0faAb738F6e346e545fDE02aEF9B1A01ee7",
-   "poolUsdc": 14612,
-   "nav": 444.12523403,
-   "navUpdatedAt": 1796928006
+   "poolUsdc": 120266,
+   "nav": 439.2910101,
+   "navUpdatedAt": 1796991733
+  },
+  {
+   "symbol": "AAPLc",
+   "token": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+   "feed": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
+   "pool": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
+   "poolUsdc": 79424,
+   "nav": 341.47328411,
+   "navUpdatedAt": 1796936339
   }
  ],
  "skipped": [

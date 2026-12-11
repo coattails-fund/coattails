@@ -8,3 +8,7 @@ out/
 cache/
 broadcast/
 next-env.d.ts
+.taste-skill/
+.uicraft-read.json
+*.tsbuildinfo
+web/design-research/**/*.png

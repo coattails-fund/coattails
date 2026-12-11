@@ -14,7 +14,7 @@ Built for Base "Stocks Maxxing": community fees into a visible stock treasury.
 - **Maps them to tokens.** A bought ticker is mirrorable when its Coinbase tokenized stock has an Aerodrome Slipstream USDC pool and a Chainlink NAV feed, both read onchain.
 - **Buys under rules the contract enforces.** The attestor signs one filing line (EIP-712). The keeper submits it. `Coattails.sol` accepts it once, inside a per-purchase cap and a daily cap, only at a price within the set distance of Chainlink NAV.
 - **Reconciles.** USDC received equals USDC spent plus withdrawn plus held. Token balances cover every recorded purchase. Each purchase matches its filing line, ticker and PDF hash, or the report fails.
-- **Ranks.** The leaderboard measures each lawmaker's mirrorable buys from the first market close after disclosure.
+- **Ranks.** The leaderboard measures every stock purchase each lawmaker disclosed, from the first market close after the filing became public.
 
 ## Evidence
 
