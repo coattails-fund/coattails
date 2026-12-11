@@ -23,7 +23,7 @@ const abi = parseAbi([
 
 const root = new URL("..", import.meta.url).pathname;
 const client = createPublicClient({ chain: base, transport: http(process.env.BASE_RPC_URL ?? "https://mainnet.base.org", { retryCount: 6, retryDelay: 800 }), batch: { multicall: true } });
-const { trades } = JSON.parse(readFileSync(root + "cache/trades.json"));
+const { trades } = JSON.parse(readFileSync(root + "data/trades.json"));
 const wanted = new Map(trades.filter((t) => t.type === "P" && t.token).map((t) => [t.token, t.symbol]));
 const feedsRes = await fetch("https://api.coinbase.com/v1/tokenized-stocks/nav-feeds");
 const feeds = new Map((await feedsRes.json()).nav_feeds.map((f) => [f.contract_address.toLowerCase(), f.nav_feed_address]));

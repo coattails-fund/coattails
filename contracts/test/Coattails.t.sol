@@ -103,6 +103,13 @@ contract CoattailsForkTest is Test {
         assertEq(uint256(last.topics[1]), 20035669);
         assertEq(address(uint160(uint256(last.topics[2]))), nvda);
         assertTrue(treasury.executed(treasury.filingKey(20035669, 3)));
+
+        Coattails.Purchase[] memory p = treasury.purchases();
+        assertEq(p.length, 1);
+        assertEq(p[0].docId, 20035669);
+        assertEq(p[0].token, nvda);
+        assertEq(p[0].tokensOut, IERC20(nvda).balanceOf(address(treasury)));
+        assertEq(treasury.fundings()[0].source, bytes32("coin-fees"));
     }
 
     function test_oneBuyPerFilingLine() public {
@@ -201,6 +208,7 @@ contract CoattailsForkTest is Test {
         treasury.executeWithdrawal();
         vm.stopPrank();
         assertEq(IERC20(USDC).balanceOf(owner), 40e6);
+        assertEq(treasury.withdrawn(USDC), 40e6);
     }
 }
 

@@ -1,8 +1,10 @@
 // Pulls the House Clerk filing index and every Periodic Transaction Report filed in the window,
 // parses them, and maps bought tickers to Coinbase tokenized stocks. Needs unzip and pdftotext (poppler).
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { parsePtr } from "./ptr.mjs";
+import { leaderboard } from "./leaderboard.mjs";
 
 const CLERK = "https://disclosures-clerk.house.gov/public_disc";
 const TOKENS = "https://api.coinbase.com/v1/tokenized-stocks";
@@ -54,13 +56,14 @@ for (const f of ptrs) {
   const pdf = `${cache}/${f.docId}.pdf`;
   const url = `${CLERK}/ptr-pdfs/${f.year}/${f.docId}.pdf`;
   if (!existsSync(pdf)) writeFileSync(pdf, Buffer.from(await (await get(url)).arrayBuffer()));
+  const pdfSha256 = "0x" + createHash("sha256").update(readFileSync(pdf)).digest("hex");
   const text = execFileSync("pdftotext", ["-layout", pdf, "-"]).toString();
   const trades = parsePtr(text);
   if (!trades.length) unreadable.push(f.docId);
   trades.forEach((t, row) => {
     const token = t.ticker && bySymbol.get(t.ticker.replace(".", "") + "c");
     filings.push({
-      ...t, row, docId: f.docId, url, member: f.member, district: f.district, filed: f.filed,
+      ...t, row, docId: f.docId, url, pdfSha256, member: f.member, district: f.district, filed: f.filed,
       token: token?.contract_address ?? null, symbol: token?.symbol ?? null,
     });
   });
@@ -75,5 +78,7 @@ const summary = {
   mirrorableTickers: [...new Set(mirrorable.map((t) => t.symbol))].sort(),
   mirrorableMembers: [...new Set(mirrorable.map((t) => t.member))].sort(),
 };
-writeFileSync(root + "cache/trades.json", JSON.stringify({ summary, trades: filings }, null, 1));
+mkdirSync(root + "data", { recursive: true });
+writeFileSync(root + "data/trades.json", JSON.stringify({ summary, trades: filings }));
+writeFileSync(root + "data/leaderboard.json", JSON.stringify(await leaderboard(mirrorable)));
 console.log(JSON.stringify(summary, null, 1));

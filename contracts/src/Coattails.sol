@@ -61,7 +61,31 @@ contract Coattails is Ownable2Step, ReentrancyGuard, EIP712 {
         uint256 readyAt;
     }
 
+    /// A purchase and the disclosure line behind it. Kept in storage so the report needs no indexer.
+    struct Purchase {
+        uint32 docId;
+        uint16 row;
+        address token;
+        uint256 usdcSpent;
+        uint256 tokensOut;
+        uint256 navAnswer;
+        bytes32 pdfSha256;
+        uint256 blockNumber;
+    }
+
+    struct Funding {
+        address from;
+        uint256 amount;
+        bytes32 source;
+        uint256 blockNumber;
+    }
+
+    uint256 public constant MIN_FUNDING = 1e6;
+
     IERC20 public immutable USDC;
+    Purchase[] private _purchases;
+    Funding[] private _fundings;
+    mapping(address token => uint256) public withdrawn;
     address public keeper;
     address public attestor;
     uint256 public maxPerBuy;
@@ -106,6 +130,7 @@ contract Coattails is Ownable2Step, ReentrancyGuard, EIP712 {
     error NoFill();
     error PriceAboveNav();
     error NotReady();
+    error BelowMinimum();
 
     constructor(
         address usdc,
@@ -123,8 +148,18 @@ contract Coattails is Ownable2Step, ReentrancyGuard, EIP712 {
 
     /// Any fee source pays the treasury here; `source` labels it in the reconcile report.
     function fund(uint256 amount, bytes32 source) external nonReentrant {
+        if (amount < MIN_FUNDING) revert BelowMinimum();
+        _fundings.push(Funding(msg.sender, amount, source, block.number));
         USDC.safeTransferFrom(msg.sender, address(this), amount);
         emit Funded(msg.sender, amount, source);
+    }
+
+    function purchases() external view returns (Purchase[] memory) {
+        return _purchases;
+    }
+
+    function fundings() external view returns (Funding[] memory) {
+        return _fundings;
     }
 
     function filingKey(uint32 docId, uint16 row) public pure returns (bytes32) {
@@ -155,6 +190,7 @@ contract Coattails is Ownable2Step, ReentrancyGuard, EIP712 {
         (uint256 nav, uint256 limitPerToken, uint8 feedDecimals) = _quote(m.feed);
         (spent, tokensOut) = _swap(m.pool, IERC20(f.token), usdcIn, limitPerToken, feedDecimals);
         spentOn[today] += spent;
+        _purchases.push(Purchase(f.docId, f.row, f.token, spent, tokensOut, nav, f.pdfSha256, block.number));
         emit Bought(f.docId, f.row, f.token, spent, tokensOut, nav, f.pdfSha256);
     }
 
@@ -192,6 +228,7 @@ contract Coattails is Ownable2Step, ReentrancyGuard, EIP712 {
         Withdrawal memory w = pending;
         if (w.readyAt == 0 || block.timestamp < w.readyAt) revert NotReady();
         delete pending;
+        withdrawn[w.token] += w.amount;
         IERC20(w.token).safeTransfer(w.to, w.amount);
         emit Withdrawn(w.token, w.to, w.amount);
     }
