@@ -1,0 +1,19 @@
+{
+  "chainId": 84532,
+  "testUSD": "0x86d75a770abf069b6be871c6cb65dff4688c4414",
+  "treasury": "0xf96933734eab5ed642d2f9ae534631c95d5dd9a5",
+  "markets": [
+    {
+      "symbol": "tNVDA",
+      "token": "0x717c1d23313dd90e629aa4aa6ce00c0ca3c620b1",
+      "feed": "0x3c3b3e4a8051f3ca60c3681b5d71e59641ada9a2",
+      "pool": "0x3ba9d420751f80f1681fade535017bb266087ed3"
+    },
+    {
+      "symbol": "tAMZN",
+      "token": "0x55fbb4006bf2adcd49524063ed20005a0025969a",
+      "feed": "0x2387f62356ae611c265ca52d6ee84f32014e0fc9",
+      "pool": "0x2876674dc617f23e99107e718f94ddcbf5c11339"
+    }
+  ]
+}
