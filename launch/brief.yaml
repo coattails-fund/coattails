@@ -1,0 +1,83 @@
+product:
+  name: "House Money"
+  tagline: "The House files. House Money buys."
+  one_liner: "A community treasury that buys the stocks House members disclose, each purchase pinned to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@buildonbase"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 45
+
+proof_points:
+  - claim: "treasury bought AMZN on filing 20037974 line 0"
+    receipt: "Base Sepolia tx 0x39836b899c229403d4742eb96b6485767181c8b420be3f15293d45ff7c107b99, block 70906412"
+    kind: "tx"
+  - claim: "treasury reconciled in public"
+    receipt: "RECONCILED: 2 purchases each matched to a filing line, token and PDF hash. Funded 100 = spent 10 + held 90 (Base Sepolia, block 70906460)"
+    kind: "stat"
+
+scenes_hint:
+  - id: slip
+    beat: hook
+    duration_seconds: 4
+    visual: device-browser
+    route_label: "housemoney-fund.vercel.app/filings/20037940"
+    text: "Congress|files its trades."
+    asset: "capture:/slip"
+
+  - id: signed
+    beat: demo
+    duration_seconds: 6
+    visual: device-browser
+    route_label: "housemoney-fund.vercel.app"
+    text: "One filing line.|One signature."
+    asset: "capture:/signed"
+
+  - id: bought
+    beat: proof
+    duration_seconds: 7
+    visual: receipt
+    text: "The treasury buys|the same stock."
+    receipt_index: 0
+    receipt_slip:
+      merchant: "BOUGHT tAMZN, FILING 20037974"
+      amount: "5 tUSD"
+      meta: "Base Sepolia · block 70906412 · 0x39836b…7b99"
+    asset: "generated:receipt"
+
+  - id: board
+    beat: demo
+    duration_seconds: 7
+    visual: device-browser
+    route_label: "housemoney-fund.vercel.app/lawmakers"
+    text: "18 of 20 are down|since they filed."
+    asset: "capture:/board"
+
+  - id: reconcile
+    beat: proof
+    duration_seconds: 6
+    visual: receipt
+    text: "Reconciled|in public."
+    receipt_index: 1
+    receipt_slip:
+      merchant: "RECONCILED, BASE SEPOLIA"
+      amount: "100 = 10 + 90"
+      meta: "2 buys matched to filing lines · block 70906460"
+    asset: "generated:receipt"
+
+  - id: end
+    beat: cta
+    duration_seconds: 5
+    visual: card
+    text: "The House files.|House Money buys."
+    asset: "generated:typographic"

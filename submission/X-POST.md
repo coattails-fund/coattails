@@ -1,35 +1,25 @@
-# X thread draft (owner's account)
+# X thread (owner's account)
 
-Replace [LOOM] before posting. Add the Basescan link once the treasury is on mainnet.
+Attach launch/out/film.mp4 to tweet 1. The clips for tweets 2 to 4 are launch/out/t2.mp4, t3.mp4 and t4.mp4. Every tweet is at most 270 characters.
 
-**1/**
-House members have to publish their stock trades. So I built a community treasury that buys them.
+**1/** (film.mp4)
+Congress files its trades. House Money buys them.
 
-House Money: fees in, tokenized stock out, every purchase pinned to the filing line that triggered it. On @base.
+A community treasury on @base follows each House stock disclosure line by line, and every buy carries the filing number it came from. The demo runs on Base Sepolia.
 
-[LOOM]
-https://housemoney-fund.vercel.app
 @buildonbase
 
-**2/**
-18 of 20 lawmakers are down on their disclosed picks since the public could see them.
+**2/** (t2)
+18 of 20 lawmakers are down since their filings went public. Returns start at the first close after each filing is public, the first price anyone could act on. Every lawmaker has a ranked page with hit rate and days to disclose.
 
-Pick your fighter: https://housemoney-fund.vercel.app/lawmakers
+**3/** (t3)
+A filing line buys once. The attestor signs that line, the treasury swaps into the stock token, and the filing number lands in the Bought event. A second attempt on the same line reverts. Shown on Base Sepolia with test tokens, filing 20037974.
 
-**3/**
-Every lawmaker has a scoreboard page. Every filing line has a typed slip with its PDF.
-https://housemoney-fund.vercel.app/lawmakers/cleo-fields
-
-**4/**
-It reads trade reports straight from the Clerk of the House.
-Since Oct 11: 91 reports, 219 disclosed stock buys, 95 in names Coinbase has tokenized, 26 with a live Aerodrome pool and Chainlink NAV.
+**4/** (t4)
+The reconcile is public: funded equals spent plus held, and every purchase matches a filing line, a token and a PDF hash. Running a community coin on Base? Send a share of its fees to the treasury with fund(amount, source).
 
 **5/**
-The contract decides what it may buy: one signed filing line, one time, capped per purchase and per day, priced against Chainlink NAV. Withdrawals wait seven days in public.
-
-USDC received = USDC spent + withdrawn + held, checked on every page load.
-
-**6/**
-Running a community coin on Base? Route a share of the fees: https://housemoney-fund.vercel.app/fund
+Read the filings, the lawmaker scoreboard and the buy list:
+https://housemoney-fund.vercel.app
 
 Not available to US persons. Tokenized stocks carry no voting rights.
