@@ -2,14 +2,14 @@
 import { getAbiItem, hexToString, trim } from "viem";
 import { USDC, erc20Abi, treasuryAbi } from "./abi.mjs";
 
-export async function reconcile(client, treasury, trades, markets) {
+export async function reconcile(client, treasury, trades, markets, usdcToken = USDC) {
   const blockNumber = await client.getBlockNumber();
   const read = (address, abi, functionName, args) => client.readContract({ address, abi, functionName, args, blockNumber });
   const [purchases, fundings, usdcBalance, usdcWithdrawn] = await Promise.all([
     read(treasury, treasuryAbi, "purchases"),
     read(treasury, treasuryAbi, "fundings"),
-    read(USDC, erc20Abi, "balanceOf", [treasury]),
-    read(treasury, treasuryAbi, "withdrawn", [USDC]),
+    read(usdcToken, erc20Abi, "balanceOf", [treasury]),
+    read(treasury, treasuryAbi, "withdrawn", [usdcToken]),
   ]);
 
   const txAt = async (block, event, match) => {
