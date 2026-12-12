@@ -3,8 +3,8 @@ import Link from "next/link";
 export function Brand() {
   return (
     <Link href="/" className="brand">
-      <span aria-hidden="true" className="brand-mark">C</span>
-      Coattails
+      <span aria-hidden="true" className="brand-mark">H</span>
+      House Money
     </Link>
   );
 }

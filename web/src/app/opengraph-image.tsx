@@ -4,7 +4,7 @@ import { pct } from "@/lib/format";
 import { scoreboard, sortMembers } from "@/lib/stats";
 
 export { size } from "@/lib/card";
-export const alt = "Coattails scoreboard: House members' disclosed stock picks since their filings went public";
+export const alt = "House Money scoreboard: House members' disclosed stock picks since their filings went public";
 export const contentType = "image/png";
 
 export default function Image() {

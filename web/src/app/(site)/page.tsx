@@ -140,7 +140,7 @@ export default async function Landing() {
           <ol>
             <li>
               <h3>A member files</h3>
-              <p>The report reaches the Clerk of the House. Coattails reads the ticker, side, dates and amount, and hashes the PDF.</p>
+              <p>The report reaches the Clerk of the House. House Money reads the ticker, side, dates and amount, and hashes the PDF.</p>
               <pre data-ui><code>{`${line.ticker}  P  ${line.traded}  ${line.amount}
 sha256 ${line.pdfSha256.slice(0, 26)}…`}</code></pre>
             </li>

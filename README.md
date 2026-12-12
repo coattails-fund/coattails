@@ -1,10 +1,10 @@
-# Coattails
+# House Money
 
-**Live app:** https://coattails-phi.vercel.app
+**Live app:** https://housemoney-fund.vercel.app
 
 A community treasury on Base that buys what members of the U.S. House disclose buying, and shows every purchase next to the filing that triggered it.
 
-House members publish each stock trade in a Periodic Transaction Report under the STOCK Act. Coattails reads those reports from the Clerk of the House, finds the purchases that match a Coinbase tokenized stock with live onchain liquidity, and buys them with the community's USDC. Fees come in, an approved purchase goes out, and a report reconciles the two to the cent.
+House members publish each stock trade in a Periodic Transaction Report under the STOCK Act. House Money reads those reports from the Clerk of the House, finds the purchases that match a Coinbase tokenized stock with live onchain liquidity, and buys them with the community's USDC. Fees come in, an approved purchase goes out, and a report reconciles the two to the cent.
 
 Built for Base "Stocks Maxxing": community fees into a visible stock treasury.
 
@@ -12,13 +12,13 @@ Built for Base "Stocks Maxxing": community fees into a visible stock treasury.
 
 | Page | What it shows |
 |---|---|
-| [/](https://coattails-phi.vercel.app) | The latest filing slip beside its treasury buy, the reconcile line, the scoreboard, and how many lawmakers are down since their filings went public |
-| [/treasury](https://coattails-phi.vercel.app/treasury) | Holdings at NAV, the reconcile equation, every purchase beside its filing line, and the buy list priced live from Chainlink and Aerodrome |
-| [/lawmakers](https://coattails-phi.vercel.app/lawmakers) | Every member with a disclosed purchase, ranked by return since disclosure, hit rate, picks or days to disclose |
-| [/lawmakers/gilbert-cisneros](https://coattails-phi.vercel.app/lawmakers/gilbert-cisneros) | One member's picks: entry, latest close, return, sparkline, filing PDF and whether the treasury mirrored it |
-| [/filings](https://coattails-phi.vercel.app/filings) | Every disclosed purchase line, filtered by status, stock or lawmaker |
-| [/filings/20037940-12](https://coattails-phi.vercel.app/filings/20037940-12) | The typed filing slip, the PDF and its hash, and the buy or the queue position |
-| [/fund](https://coattails-phi.vercel.app/fund) | Pay USDC in from a wallet, the call a community coin makes, and every source that has paid in |
+| [/](https://housemoney-fund.vercel.app) | The latest filing slip beside its treasury buy, the reconcile line, the scoreboard, and how many lawmakers are down since their filings went public |
+| [/treasury](https://housemoney-fund.vercel.app/treasury) | Holdings at NAV, the reconcile equation, every purchase beside its filing line, and the buy list priced live from Chainlink and Aerodrome |
+| [/lawmakers](https://housemoney-fund.vercel.app/lawmakers) | Every member with a disclosed purchase, ranked by return since disclosure, hit rate, picks or days to disclose |
+| [/lawmakers/gilbert-cisneros](https://housemoney-fund.vercel.app/lawmakers/gilbert-cisneros) | One member's picks: entry, latest close, return, sparkline, filing PDF and whether the treasury mirrored it |
+| [/filings](https://housemoney-fund.vercel.app/filings) | Every disclosed purchase line, filtered by status, stock or lawmaker |
+| [/filings/20037940-12](https://housemoney-fund.vercel.app/filings/20037940-12) | The typed filing slip, the PDF and its hash, and the buy or the queue position |
+| [/fund](https://housemoney-fund.vercel.app/fund) | Pay USDC in from a wallet, the call a community coin makes, and every source that has paid in |
 
 Every lawmaker page and filing page carries its own link card, so a shared link shows the name, the return since disclosure and the picks. Filters and sort order live in the URL.
 

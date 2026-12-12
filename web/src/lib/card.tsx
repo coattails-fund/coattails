@@ -23,7 +23,7 @@ export async function card(children: React.ReactNode) {
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: PAPER, color: INK, fontFamily: "Body", padding: "44px 60px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: `4px solid ${INK}`, paddingBottom: 18 }}>
-          <div style={{ display: "flex", fontFamily: "Display", fontSize: 34 }}>Coattails</div>
+          <div style={{ display: "flex", fontFamily: "Display", fontSize: 34 }}>House Money</div>
           <div style={{ display: "flex", fontFamily: "Typed", fontSize: 24, color: SOFT }}>U.S. House stock disclosures, mirrored on Base</div>
         </div>
         {children}

@@ -9,10 +9,10 @@ const typed = Courier_Prime({ weight: ["400", "700"], subsets: ["latin"], variab
 export const viewport: Viewport = { themeColor: "#f4f3ee" };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL || "https://coattails-phi.vercel.app"),
-  title: { default: "Coattails: a community treasury that buys what the House discloses", template: "%s | Coattails" },
+  metadataBase: new URL(process.env.SITE_URL || "https://housemoney-fund.vercel.app"),
+  title: { default: "House Money: a community treasury that buys what the House discloses", template: "%s | House Money" },
   description: "Every purchase on Base is tied to the STOCK Act filing line that triggered it.",
-  openGraph: { siteName: "Coattails", type: "website" },
+  openGraph: { siteName: "House Money", type: "website" },
   twitter: { card: "summary_large_image" },
 };
 

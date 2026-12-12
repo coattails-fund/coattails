@@ -1,4 +1,4 @@
-# Coattails design system
+# House Money design system
 
 Art direction: a records office, printed. Bond paper, black ink, one red stamp; every purchase is a typed slip stapled to the filing behind it.
 

@@ -17,4 +17,4 @@ Before recording:
 | 0:42 | Terminal: `MAX_BUYS=1 node --env-file=../.env keeper/execute.mjs` | "The keeper takes the next filing line, the attestor signs it, the contract buys it on Aerodrome. Real transaction." |
 | 0:55 | Open the printed hash on Basescan, show the token transfer | "USDC out, tokenized stock in, filing number and PDF hash in the event." |
 | 1:06 | /treasury: holdings, then the reconcile equation | "Fees received equal stock bought plus cash held. Every purchase matches its filing, or this turns red." |
-| 1:18 | /fund: pay-in panel and the sources table | "A community coin points a share of its fees here. That is Coattails." |
+| 1:18 | /fund: pay-in panel and the sources table | "A community coin points a share of its fees here. That is House Money." |

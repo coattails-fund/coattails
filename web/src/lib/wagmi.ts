@@ -10,7 +10,7 @@ export const DATA_SUFFIX = code ? Attribution.toDataSuffix({ codes: [code] }) : 
 export const config = createConfig({
   chains: [base],
   connectors: [
-    coinbaseWallet({ appName: "Coattails" }),
+    coinbaseWallet({ appName: "House Money" }),
     ...(process.env.NEXT_PUBLIC_WC_PROJECT_ID ? [walletConnect({ projectId: process.env.NEXT_PUBLIC_WC_PROJECT_ID, telemetryEnabled: false })] : []),
     injected(),
   ],
