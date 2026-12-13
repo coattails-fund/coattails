@@ -1,6 +1,6 @@
-# House Money deployments
+# House Money treasury addresses
 
-This file is the canonical list of deployed contract addresses for House Money. Every new deployment is added here.
+The treasury contract and the assets it holds or swaps through, per chain.
 
 ## Base mainnet (chain id 8453)
 
