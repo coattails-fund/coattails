@@ -1,0 +1,78 @@
+# ep01: One filing line, one buy
+# Point: A single filing line (Salazar, NVDA, report 20037940 row 16) and the Base Sepolia buy that carries the same filing number.
+# Scenes carry a render: block read by launch/series/scratch/compose.html (records-office compositor); the keys above it follow launch-video briefs/SCHEMA.md.
+product:
+  name: "House Money"
+  tagline: "The House files. The treasury buys."
+  one_liner: "A community treasury on Base that buys the stocks House members disclose, each purchase tied to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@housemoneyyy"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 16
+
+proof_points:
+  - claim: "Salazar NVDA filing 20037940 row 16 was bought on Base Sepolia (test tokens)"
+    receipt: "tx 0xd733635176ba36e072ff6f2ac2ff3eb26b2d54cb2251891e920d15c32739fc7c, block 70906426; purchases() read at block 73658968"
+    kind: "tx"
+
+scenes_hint:
+  - id: "line"
+    beat: "demo"
+    text: "A filing line.|Report #20037940, line 17. An NVDA purchase, made public Dec 8."
+    visual: "device-browser"
+    asset: "capture:filing-nvda"
+    duration_seconds: 6
+    route_label: "housemoney-fund.vercel.app/filings/20037940-16"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/filing-nvda.png"
+      imgW: 1000
+      imgH: 900
+      cam: [{"x":20,"y":118,"w":960},{"x":26,"y":218,"w":490}]
+      camT: [2.2, 3.0]
+      marks: [{"x":40,"y":124,"w":520,"h":34,"t0":1.2,"t1":2.2},{"x":64,"y":236,"w":255,"h":40,"t0":3}]
+      callouts: [{"x":80,"y":730,"t0":3.2,"big":"Line 17","small":"Report #20037940"}]
+      label: "housemoney-fund.vercel.app/filings/20037940-16"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["A filing line.","Report #20037940, line 17. An NVDA purchase, made public Dec 8."]
+  - id: "bought"
+    beat: "proof"
+    text: "The same line, bought.|The Bought event on Base Sepolia carries filing 20037940, row 16."
+    visual: "receipt"
+    asset: "generated:receipt"
+    duration_seconds: 7
+    receipt_index: 0
+    receipt_slip:
+      merchant: "Bought, Base Sepolia (test tokens)"
+      amount: "#20037940, row 16"
+      meta: "Base Sepolia, test tokens"
+    render:
+      kind: "slip"
+      head: ["The same line, bought.","The Bought event on Base Sepolia carries filing 20037940, row 16."]
+      slip:
+        title: "Bought, Base Sepolia (test tokens)"
+        rows: [["Filing","#20037940, row 16"],["Filer","Maria Elvira Salazar"],["Asset","NVDA, as tNVDA"],["Bought","0.03950302 tNVDA"],["Paid","5 tUSD"],["Block","70906426"],["Tx","0xd73363…fc7c"]]
+        note: "The page counts lines from 1, so row 16 is line 17."
+        stamp: "Bought"
+        stampAt: 3.2
+      tag: "BASE SEPOLIA · TEST TOKENS"
+  - id: "end"
+    beat: "cta"
+    text: "The House files.|The treasury buys."
+    visual: "card"
+    asset: "generated:typographic"
+    duration_seconds: 3
+    render:
+      kind: "end"

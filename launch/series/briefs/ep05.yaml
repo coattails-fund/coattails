@@ -1,0 +1,76 @@
+# ep05: Two calls route a coin's fees
+# Point: A community coin routes fees with approve then fund(amount, source), and the source label is public.
+# Scenes carry a render: block read by launch/series/scratch/compose.html (records-office compositor); the keys above it follow launch-video briefs/SCHEMA.md.
+product:
+  name: "House Money"
+  tagline: "The House files. The treasury buys."
+  one_liner: "A community treasury on Base that buys the stocks House members disclose, each purchase tied to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@housemoneyyy"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 17
+
+proof_points:
+  - claim: "fund(100 tUSD, \"coin-fees\") recorded on Base Sepolia (test tokens)"
+    receipt: "tx 0x8513a2c2b6d868852ea11bf99e2a275ba6ed40279111deec95601995ae971dbc, block 70906399; fundings() at block 73658968 returns label coin-fees"
+    kind: "tx"
+
+scenes_hint:
+  - id: "calls"
+    beat: "demo"
+    text: "Two calls route a coin's fees.|approve, then fund(amount, source). The source is the coin's name."
+    visual: "device-browser"
+    asset: "capture:fund"
+    duration_seconds: 7
+    route_label: "housemoney-fund.vercel.app/fund"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/fund.png"
+      imgW: 1000
+      imgH: 900
+      cam: [{"x":506,"y":368,"w":466},{"x":506,"y":368,"w":466}]
+      marks: [{"x":550,"y":412,"w":300,"h":12,"t0":1.8,"t1":3.4},{"x":550,"y":472,"w":400,"h":12,"t0":3.5}]
+      callouts: [{"x":80,"y":730,"t0":2,"t1":3.4,"big":"1. approve","small":"let the treasury pull USDC"},{"x":80,"y":730,"t0":3.7,"big":"2. fund()","small":"amount and a source label"}]
+      label: "housemoney-fund.vercel.app/fund"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["Two calls route a coin's fees.","approve, then fund(amount, source). The source is the coin's name."]
+  - id: "funded"
+    beat: "proof"
+    text: "The label is public.|fundings() lists who paid, how much, and the source label."
+    visual: "receipt"
+    asset: "generated:receipt"
+    duration_seconds: 7
+    receipt_index: 0
+    receipt_slip:
+      merchant: "Funded, Base Sepolia (test tokens)"
+      amount: "100 tUSD"
+      meta: "Base Sepolia, test tokens"
+    render:
+      kind: "slip"
+      head: ["The label is public.","fundings() lists who paid, how much, and the source label."]
+      slip:
+        title: "Funded, Base Sepolia (test tokens)"
+        rows: [["Call","fund(100 tUSD, \"coin-fees\")"],["Source","coin-fees"],["Amount","100 tUSD"],["Block","70906399"],["Tx","0x8513a2…1dbc"]]
+        stamp: "Funded"
+        stampAt: 3
+      tag: "BASE SEPOLIA · TEST TOKENS"
+  - id: "end"
+    beat: "cta"
+    text: "The House files.|The treasury buys."
+    visual: "card"
+    asset: "generated:typographic"
+    duration_seconds: 3
+    render:
+      kind: "end"

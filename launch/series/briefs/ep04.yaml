@@ -1,0 +1,98 @@
+# ep04: Three places, one hash
+# Point: The filing PDF hash on the app page, the hash of the Clerk PDF computed today, and the hash in the Bought event are the same value.
+# Scenes carry a render: block read by launch/series/scratch/compose.html (records-office compositor); the keys above it follow launch-video briefs/SCHEMA.md.
+product:
+  name: "House Money"
+  tagline: "The House files. The treasury buys."
+  one_liner: "A community treasury on Base that buys the stocks House members disclose, each purchase tied to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@housemoneyyy"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 20
+
+proof_points:
+  - claim: "sha256(20037940.pdf from disclosures-clerk.house.gov) = Bought.pdfSha256 = app page hash"
+    receipt: "shasum -a 256 read 2026-12-19; purchases() at Base Sepolia block 73658968 (Bought at block 70906426)"
+    kind: "tx"
+
+scenes_hint:
+  - id: "page"
+    beat: "demo"
+    text: "Hash the filing yourself.|The app prints the SHA-256 of the PDF it read."
+    visual: "device-browser"
+    asset: "capture:filing-nvda"
+    duration_seconds: 5
+    route_label: "housemoney-fund.vercel.app/filings/20037940-16"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/filing-nvda.png"
+      imgW: 1000
+      imgH: 900
+      cam: [{"x":20,"y":118,"w":960},{"x":26,"y":404,"w":490}]
+      camT: [1.0, 1.8]
+      marks: [{"x":40,"y":650,"w":440,"h":60,"t0":1.8}]
+      callouts: [{"x":80,"y":730,"t0":2,"big":"0xbb9ccc…fca1","small":"SHA-256 on the page"}]
+      label: "housemoney-fund.vercel.app/filings/20037940-16"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["Hash the filing yourself.","The app prints the SHA-256 of the PDF it read."]
+  - id: "clerk"
+    beat: "proof"
+    text: "The Clerk's PDF, hashed.|Downloaded from disclosures-clerk.house.gov on Dec 19 and hashed."
+    visual: "receipt"
+    asset: "generated:receipt"
+    duration_seconds: 6
+    receipt_index: 0
+    receipt_slip:
+      merchant: "shasum -a 256 20037940.pdf"
+      amount: "bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1"
+      meta: "Base Sepolia, test tokens"
+    render:
+      kind: "slip"
+      head: ["The Clerk's PDF, hashed.","Downloaded from disclosures-clerk.house.gov on Dec 19 and hashed."]
+      slip:
+        title: "shasum -a 256 20037940.pdf"
+        rows: [["Source","disclosures-clerk.house.gov, ptr-pdfs/2026/20037940.pdf"],["SHA-256","bb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1"]]
+        note: "Read 2026-12-19. 87,746 bytes."
+        top: 210
+      tag: "CLERK OF THE HOUSE · READ DEC 19 2026"
+  - id: "event"
+    beat: "proof"
+    text: "The buy carries the same hash.|Bought event, filing 20037940 row 16, Base Sepolia."
+    visual: "receipt"
+    asset: "generated:receipt"
+    duration_seconds: 6
+    receipt_index: 0
+    receipt_slip:
+      merchant: "Bought, Base Sepolia (test tokens)"
+      amount: "0xbb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1"
+      meta: "Base Sepolia, test tokens"
+    render:
+      kind: "slip"
+      head: ["The buy carries the same hash.","Bought event, filing 20037940 row 16, Base Sepolia."]
+      slip:
+        title: "Bought, Base Sepolia (test tokens)"
+        rows: [["Filing","#20037940, row 16"],["pdfSha256","0xbb9ccc20d841d22a0f1a9ae9eea9218b8cd9c1ea444f4b6150a8556bcdf7fca1"],["Block","70906426"],["Tx","0xd73363…fc7c"]]
+        stamp: "Match"
+        stampAt: 2.4
+        top: 210
+      tag: "BASE SEPOLIA · TEST TOKENS"
+  - id: "end"
+    beat: "cta"
+    text: "The House files.|The treasury buys."
+    visual: "card"
+    asset: "generated:typographic"
+    duration_seconds: 3
+    render:
+      kind: "end"

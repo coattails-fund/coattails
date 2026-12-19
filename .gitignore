@@ -12,3 +12,6 @@ next-env.d.ts
 .uicraft-read.json
 *.tsbuildinfo
 web/design-research/**/*.png
+launch/series/*.mp4
+launch/series/frames/
+launch/series/scratch/render/

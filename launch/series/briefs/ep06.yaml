@@ -1,0 +1,51 @@
+# ep06: A card per lawmaker
+# Point: Every lawmaker page unfurls as a 1200x630 card with return, picks and days to filing.
+# Scenes carry a render: block read by launch/series/scratch/compose.html (records-office compositor); the keys above it follow launch-video briefs/SCHEMA.md.
+product:
+  name: "House Money"
+  tagline: "The House files. The treasury buys."
+  one_liner: "A community treasury on Base that buys the stocks House members disclose, each purchase tied to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@housemoneyyy"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 13
+
+proof_points:
+  - claim: "each /lawmakers/<slug> serves twitter:card summary_large_image with a 1200x630 PNG"
+    receipt: "og:image PNGs fetched 2026-12-19 for gilbert-cisneros, maria-elvira-salazar, harriet-hageman"
+    kind: "screenshot"
+
+scenes_hint:
+  - id: "cards"
+    beat: "demo"
+    text: "A card per lawmaker.|Paste a lawmaker page link into a post and it unfurls like this."
+    visual: "device-browser"
+    asset: "capture:og"
+    duration_seconds: 10
+    route_label: "housemoney-fund.vercel.app/lawmakers/gilbert-cisneros"
+    render:
+      kind: "cards"
+      head: ["A card per lawmaker.","Paste a lawmaker page link into a post and it unfurls like this."]
+      label: "housemoney-fund.vercel.app/lawmakers/<name>/opengraph-image"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      cards: [{"image":"file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/og-gilbert-cisneros.png","t0":0},{"image":"file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/og-maria-elvira-salazar.png","t0":3.2},{"image":"file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/og-harriet-hageman.png","t0":6.2}]
+  - id: "end"
+    beat: "cta"
+    text: "The House files.|The treasury buys."
+    visual: "card"
+    asset: "generated:typographic"
+    duration_seconds: 3
+    render:
+      kind: "end"

@@ -1,0 +1,75 @@
+{
+ "account": "housemoneyyy",
+ "items": [
+  {
+   "id": "ep01",
+   "video": "/Users/kamal/Desktop/floortrades/launch/series/ep01.mp4",
+   "text": "One filing line: report #20037940, line 17, an NVDA purchase made public Dec 8. On Base Sepolia, with test tokens, the buy carries that same filing number. https://housemoney-fund.vercel.app/filings/20037940-16",
+   "topic": "One filing line, one buy",
+   "sources": [
+    "Report 20037940 line 17, NVDA, made public Dec 8: https://housemoney-fund.vercel.app/filings/20037940-16, live app, read 2026-12-19 06:58Z",
+    "Buy with test tokens: eth_getTransactionReceipt 0xd733635176ba36e072ff6f2ac2ff3eb26b2d54cb2251891e920d15c32739fc7c on sepolia.base.org, status 1, block 70906426, docId 20037940, row 16, read 2026-12-19"
+   ]
+  },
+  {
+   "id": "ep02",
+   "video": "/Users/kamal/Desktop/floortrades/launch/series/ep02.mp4",
+   "text": "Rank 1 on our lawmaker board rests on a single pick, up 7.2%. Rank 3 has 59 picks, 24 of them up, at -0.6%. Returns start after each filing goes public, to the Dec 11 close. Read the count next to the rank.",
+   "topic": "Rank and pick count",
+   "sources": [
+    "Rank 1: 1 of 1 up, +7.2%. Rank 3: 24 of 59 up, -0.6%: https://housemoney-fund.vercel.app/lawmakers, live app, read 2026-12-19 06:58Z",
+    "Return window to the Dec 11 close: https://housemoney-fund.vercel.app/lawmakers, live app, read 2026-12-19 06:58Z"
+   ]
+  },
+  {
+   "id": "ep07",
+   "video": "/Users/kamal/Desktop/floortrades/launch/series/ep07.mp4",
+   "text": "What should a treasury say no to? The same filing line twice, a buy over the cap, a price too far above NAV. All three refusals were read from Base Sepolia, on test tokens. @buildonbase",
+   "topic": "What the contract refuses",
+   "sources": [
+    "AlreadyBought block 70906431, OverCap block 70906439, SPL (pool 5% above NAV) block 70906450: eth_call rows in .progress/SEPOLIA.md",
+    "Pool price setup tx 0x0c53ce3897251044529040dca2a4e6519fa8f4a7f0d1ca45af8ab776e6ea6c94: receipt status 1, block 70906446, read 2026-12-19"
+   ]
+  },
+  {
+   "id": "ep03",
+   "video": "/Users/kamal/Desktop/floortrades/launch/series/ep03.mp4",
+   "text": "How long from trade to public filing? The board has a column for it, and you can sort by it: 606 days at the top, then 185, then 45. Returns are counted only after the filing. https://housemoney-fund.vercel.app/lawmakers?sort=days&dir=desc",
+   "topic": "Days from trade to filing",
+   "sources": [
+    "606, 185, 45 days: https://housemoney-fund.vercel.app/lawmakers?sort=days&dir=desc, live app, read 2026-12-19 06:58Z",
+    "Entry is the first close after the filing date: https://housemoney-fund.vercel.app/lawmakers/harriet-hageman, live app, read 2026-12-19 06:58Z"
+   ]
+  },
+  {
+   "id": "ep05",
+   "video": "/Users/kamal/Desktop/floortrades/launch/series/ep05.mp4",
+   "text": "Got a community coin? The fee route is two calls: approve, then fund, with your coin's name as a public label. Shown on Base Sepolia with test tokens. https://housemoney-fund.vercel.app/fund",
+   "topic": "Route coin fees in",
+   "sources": [
+    "approve then fund(uint256 amount, bytes32 source): https://housemoney-fund.vercel.app/fund, live app, read 2026-12-19 06:58Z",
+    "Public source label: tx 0x8513a2c2b6d868852ea11bf99e2a275ba6ed40279111deec95601995ae971dbc, block 70906399, Base Sepolia test tokens, label coin-fees, receipt read 2026-12-19"
+   ]
+  },
+  {
+   "id": "ep04",
+   "video": "/Users/kamal/Desktop/floortrades/launch/series/ep04.mp4",
+   "text": "Same hash in three places: the filing page, the PDF downloaded from the House Clerk, and the buy event on Base Sepolia (test tokens). You can run the check yourself. @base",
+   "topic": "One hash, three places",
+   "sources": [
+    "sha256 bb9ccc20...fca1: curl of disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf (87746 bytes) piped to shasum -a 256, 2026-12-19",
+    "Same value on https://housemoney-fund.vercel.app/filings/20037940-16, live app, read 2026-12-19 06:58Z",
+    "Same value in the Bought log data of tx 0xd733635176ba36e072ff6f2ac2ff3eb26b2d54cb2251891e920d15c32739fc7c, block 70906426, read 2026-12-19"
+   ]
+  },
+  {
+   "id": "ep06",
+   "video": "/Users/kamal/Desktop/floortrades/launch/series/ep06.mp4",
+   "text": "Every lawmaker page has its own share card: return since the filings went public, purchases disclosed, days from trade to filing. Paste a page link into a post and see it.",
+   "topic": "A card per lawmaker",
+   "sources": [
+    "Card fields and figures: /lawmakers/<slug>/opengraph-image for gilbert-cisneros, maria-elvira-salazar, harriet-hageman, fetched 2026-12-19"
+   ]
+  }
+ ]
+}

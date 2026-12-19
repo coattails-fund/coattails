@@ -1,0 +1,77 @@
+# ep07: The treasury also says no
+# Point: The contract refuses a repeated filing line, an oversized buy and a price above NAV, shown with Sepolia guard reads.
+# Scenes carry a render: block read by launch/series/scratch/compose.html (records-office compositor); the keys above it follow launch-video briefs/SCHEMA.md.
+product:
+  name: "House Money"
+  tagline: "The House files. The treasury buys."
+  one_liner: "A community treasury on Base that buys the stocks House members disclose, each purchase tied to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@housemoneyyy"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 18
+
+proof_points:
+  - claim: "AlreadyBought at block 70906431, OverCap at 70906439, SPL (price 5% above NAV) at 70906450"
+    receipt: ".progress/SEPOLIA.md guard rows (eth_call reads); pool setup tx 0x0c53ce3897251044529040dca2a4e6519fa8f4a7f0d1ca45af8ab776e6ea6c94 block 70906446 status success"
+    kind: "tx"
+
+scenes_hint:
+  - id: "refuse"
+    beat: "demo"
+    text: "What it refuses.|Same line twice. A large order. A bad price."
+    visual: "device-browser"
+    asset: "capture:landing-refuse"
+    duration_seconds: 7
+    route_label: "housemoney-fund.vercel.app/"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/landing-refuse.png"
+      imgW: 1280
+      imgH: 4100
+      cam: [{"x":520,"y":2670,"w":760},{"x":540,"y":2690,"w":720}]
+      marks: [{"x":565,"y":2722,"w":440,"h":58,"t0":1.6},{"x":565,"y":2934,"w":480,"h":64,"t0":3.4},{"x":565,"y":3028,"w":500,"h":92,"t0":5}]
+      label: "housemoney-fund.vercel.app/"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["What it refuses.","Same line twice. A large order. A bad price."]
+  - id: "guards"
+    beat: "proof"
+    text: "On chain, it said no.|Three refusals read from Base Sepolia. No funds moved."
+    visual: "receipt"
+    asset: "generated:receipt"
+    duration_seconds: 8
+    receipt_index: 0
+    receipt_slip:
+      merchant: "Refused, Base Sepolia (test tokens)"
+      amount: "AlreadyBought, block 70906431"
+      meta: "Base Sepolia, test tokens"
+    render:
+      kind: "slip"
+      head: ["On chain, it said no.","Three refusals read from Base Sepolia. No funds moved."]
+      slip:
+        title: "Refused, Base Sepolia (test tokens)"
+        rows: [["Same line twice","AlreadyBought, block 70906431"],["Over the cap (10 tUSD)","OverCap, block 70906439"],["Pool 5% above NAV","SPL, block 70906450"],["Setup tx","0x0c53ce…6c94, block 70906446"]]
+        note: "Refusals are eth_call reads of a buy, so nothing is spent. The setup tx moved the test pool price."
+        stamp: "Refused"
+        stampAt: 3.6
+        top: 170
+      tag: "BASE SEPOLIA · TEST TOKENS"
+  - id: "end"
+    beat: "cta"
+    text: "The House files.|The treasury buys."
+    visual: "card"
+    asset: "generated:typographic"
+    duration_seconds: 3
+    render:
+      kind: "end"

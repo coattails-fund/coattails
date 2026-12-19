@@ -1,0 +1,76 @@
+# ep02: Rank 1 made one pick
+# Point: Return and pick count sit side by side: rank 1 is one pick, rank 3 is fifty-nine.
+# Scenes carry a render: block read by launch/series/scratch/compose.html (records-office compositor); the keys above it follow launch-video briefs/SCHEMA.md.
+product:
+  name: "House Money"
+  tagline: "The House files. The treasury buys."
+  one_liner: "A community treasury on Base that buys the stocks House members disclose, each purchase tied to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@housemoneyyy"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 16
+
+proof_points:
+  - claim: "McCormick rank 1: 1 of 1 up, +7.2%. Cisneros rank 3: 24 of 59 up, -0.6%"
+    receipt: "live /lawmakers and /lawmakers/gilbert-cisneros read 2026-12-19, returns to the close of Dec 11, 2026"
+    kind: "stat"
+
+scenes_hint:
+  - id: "board"
+    beat: "demo"
+    text: "Rank 1 made one pick.|One pick up, +7.2%. Rank 3: 59 picks, 24 up, -0.6%."
+    visual: "device-browser"
+    asset: "capture:board"
+    duration_seconds: 7
+    route_label: "housemoney-fund.vercel.app/lawmakers"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/board.png"
+      imgW: 1000
+      imgH: 1100
+      cam: [{"x":20,"y":190,"w":960},{"x":20,"y":342,"w":960}]
+      camT: [1.2, 2.0]
+      marks: [{"x":40,"y":375,"w":920,"h":55,"t0":1.5,"t1":3.8},{"x":40,"y":484,"w":920,"h":58,"t0":4}]
+      callouts: [{"x":80,"y":730,"t0":1.7,"t1":3.8,"big":"1 pick","small":"Richard Dean McCormick, +7.2%"},{"x":80,"y":730,"t0":4.2,"big":"59 picks","small":"Gilbert Cisneros, 24 up, -0.6%"}]
+      label: "housemoney-fund.vercel.app/lawmakers"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["Rank 1 made one pick.","One pick up, +7.2%. Rank 3: 59 picks, 24 up, -0.6%."]
+  - id: "picks"
+    beat: "demo"
+    text: "The picks behind a rank.|Gilbert Cisneros: best pick APP +61.0%, worst BHE -27.9%."
+    visual: "device-browser"
+    asset: "capture:cisneros"
+    duration_seconds: 6
+    route_label: "housemoney-fund.vercel.app/lawmakers/gilbert-cisneros"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/cisneros.png"
+      imgW: 1000
+      imgH: 900
+      cam: [{"x":20,"y":196,"w":960},{"x":20,"y":196,"w":960}]
+      marks: [{"x":190,"y":228,"w":100,"h":62,"t0":1.2,"t1":3},{"x":690,"y":232,"w":268,"h":50,"t0":3.2}]
+      callouts: [{"x":80,"y":730,"t0":1.4,"t1":3,"big":"24 of 59","small":"picks up"},{"x":80,"y":730,"t0":3.4,"big":"+61.0%  -27.9%","small":"best and worst pick"}]
+      label: "housemoney-fund.vercel.app/lawmakers/gilbert-cisneros"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["The picks behind a rank.","Gilbert Cisneros: best pick APP +61.0%, worst BHE -27.9%."]
+  - id: "end"
+    beat: "cta"
+    text: "The House files.|The treasury buys."
+    visual: "card"
+    asset: "generated:typographic"
+    duration_seconds: 3
+    render:
+      kind: "end"

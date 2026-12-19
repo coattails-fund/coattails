@@ -1,0 +1,95 @@
+# ep03: The wait has its own column
+# Point: Days to disclose is a sortable column, and a return starts at the filing, not the trade.
+# Scenes carry a render: block read by launch/series/scratch/compose.html (records-office compositor); the keys above it follow launch-video briefs/SCHEMA.md.
+product:
+  name: "House Money"
+  tagline: "The House files. The treasury buys."
+  one_liner: "A community treasury on Base that buys the stocks House members disclose, each purchase tied to its filing line."
+  url: "housemoney-fund.vercel.app"
+  handle: "@housemoneyyy"
+
+brand:
+  bg: "#f4f3ee"
+  fg: "#17191e"
+  muted: "#555a64"
+  accent: "#b3261e"
+  font_family: "Besley"
+  mood: "light"
+
+platform:
+  primary: "x"
+  aspect: "16:9"
+  duration_cap_seconds: 20
+
+proof_points:
+  - claim: "Days to disclose sort: Keating 606, Hageman 185, Donalds 45; Hageman NVDA traded Apr 29, filed Nov 23 (+208d), entry 155.38, latest 125.57"
+    receipt: "live /lawmakers?sort=days&dir=desc and /lawmakers/harriet-hageman read 2026-12-19"
+    kind: "stat"
+
+scenes_hint:
+  - id: "col"
+    beat: "demo"
+    text: "The wait has a column.|Days to disclose: trade to filing, sortable."
+    visual: "device-browser"
+    asset: "capture:board"
+    duration_seconds: 5
+    route_label: "housemoney-fund.vercel.app/lawmakers"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/board.png"
+      imgW: 1000
+      imgH: 1100
+      cam: [{"x":20,"y":190,"w":960},{"x":20,"y":342,"w":960}]
+      camT: [1.0, 1.8]
+      marks: [{"x":768,"y":345,"w":111,"h":29,"t0":1.2}]
+      callouts: [{"x":80,"y":730,"t0":1.6,"big":"Days to disclose","small":"trade to filing"}]
+      label: "housemoney-fund.vercel.app/lawmakers"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["The wait has a column.","Days to disclose: trade to filing, sortable."]
+  - id: "sorted"
+    beat: "demo"
+    text: "Sorted by the wait.|606 days, 185 days, 45 days at the top."
+    visual: "device-browser"
+    asset: "capture:board-days"
+    duration_seconds: 6
+    route_label: "housemoney-fund.vercel.app/lawmakers?sort=days&dir=desc"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/board-days.png"
+      imgW: 1000
+      imgH: 1100
+      cam: [{"x":20,"y":342,"w":960},{"x":20,"y":342,"w":960}]
+      marks: [{"x":40,"y":375,"w":920,"h":55,"t0":1.5,"t1":3},{"x":40,"y":429,"w":920,"h":58,"t0":3.1}]
+      callouts: [{"x":80,"y":730,"t0":1.7,"t1":3,"big":"606 days","small":"William R. Keating, 1 pick"},{"x":80,"y":730,"t0":3.3,"big":"185 days","small":"Harriet Hageman, 78 picks"}]
+      label: "housemoney-fund.vercel.app/lawmakers?sort=days&dir=desc"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["Sorted by the wait.","606 days, 185 days, 45 days at the top."]
+  - id: "clock"
+    beat: "demo"
+    text: "The clock starts at the filing.|Traded Apr 29. Filed Nov 23. Entry is the next close: 155.38."
+    visual: "device-browser"
+    asset: "capture:hageman"
+    duration_seconds: 6
+    route_label: "housemoney-fund.vercel.app/lawmakers/harriet-hageman"
+    render:
+      kind: "page"
+      image: "file:///Users/kamal/Desktop/floortrades/launch/series/scratch/stills/hageman.png"
+      imgW: 1000
+      imgH: 900
+      cam: [{"x":20,"y":196,"w":960},{"x":20,"y":196,"w":960}]
+      marks: [{"x":40,"y":472,"w":920,"h":54,"t0":1.3}]
+      callouts: [{"x":80,"y":730,"t0":1.5,"t1":3.2,"big":"+208d","small":"traded Apr 29, filed Nov 23"},{"x":80,"y":730,"t0":3.4,"big":"155.38","small":"entry: the first close after the filing"}]
+      label: "housemoney-fund.vercel.app/lawmakers/harriet-hageman"
+      tag: "LIVE APP · READ DEC 19 2026"
+      tagLive: true
+      head: ["The clock starts at the filing.","Traded Apr 29. Filed Nov 23. Entry is the next close: 155.38."]
+  - id: "end"
+    beat: "cta"
+    text: "The House files.|The treasury buys."
+    visual: "card"
+    asset: "generated:typographic"
+    duration_seconds: 3
+    render:
+      kind: "end"
